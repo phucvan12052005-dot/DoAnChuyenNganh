@@ -429,21 +429,3 @@ DoAn_TTCN/
 Để tra cứu logic sửa trọng số, tìm `availableWeight` trong `Study.jsx` rồi theo luồng `PUT /api/components/:id` → `editComponent` → `updateComponent` → `validateWeight`.
 
 Dự án có [cấu hình Prettier](.prettierrc.json) dùng hai dấu cách mỗi cấp thụt lề và độ dài dòng mục tiêu 100 ký tự.
-
-## Phụ lục C. Chuẩn bị báo cáo Word
-
-Có thể dùng các mục 1–2 cho phần phân tích yêu cầu, mục 3–5 cho phần thiết kế và thuật toán, mục 6–7 cho phần triển khai và kiểm thử, mục 8 cho kết luận. Danh sách API và tệp mã nguồn phù hợp với phần phụ lục.
-
-### Hình minh họa
-
-Hai tệp [kiến trúc hệ thống](docs/kien-truc.svg) và [quan hệ dữ liệu](docs/quan-he-du-lieu.svg) nằm trong thư mục `docs/`. Trong Word, chọn **Chèn → Ảnh → Thiết bị này** để đưa từng sơ đồ vào báo cáo. Dùng tài khoản thử khi chụp giao diện và ẩn thông tin cá nhân.
-
-| Hình gợi ý | Nội dung cần thể hiện |
-| --- | --- |
-| Hình 3. Đăng ký và đăng nhập | Các trường bắt buộc, thông báo khi dữ liệu chưa hợp lệ. |
-| Hình 4. Tổng quan học kỳ | GPA, tín chỉ, số môn cần chú ý và hai biểu đồ. |
-| Hình 5. Quản lý điểm môn học | Điểm đã tích lũy, trung bình tạm thời và điểm cần đạt khi đã chấm 60%. |
-| Hình 6. So sánh kết quả học tập | Hai năm đã có GPA, mức thay đổi và số tín chỉ đã tổng kết. |
-| Hình 7. Đối chiếu ngày CTXH | Số ngày có minh chứng, số ngày trường xác nhận và lịch sử hoạt động. |
-| Hình 8. Quản lý công việc | Công việc có hạn, mức ưu tiên và bộ lọc hoàn thành. |
-| Hình 9. Kết quả kiểm thử | Kết quả chạy `npm.cmd --prefix backend test` với số bài đạt và không đạt. |
